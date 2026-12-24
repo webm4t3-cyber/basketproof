@@ -1,0 +1,25 @@
+{
+  "ruleId": "BP-CONDITIONS-1",
+  "query": "basketproof conditions market tax fees",
+  "objectId": "sha256-f05884968483dbc90dd81bfca55770225d748ee705738baf6c2e1e2d1a584d9b",
+  "range": [
+    0,
+    1178
+  ],
+  "contentSha256": "c563c600963acbd56a7769a81eb59f482b773f7c1d14c2acb33f352839959d1e",
+  "relativeSource": "cards/conditions/SKILL.md",
+  "rule": {
+    "id": "BP-CONDITIONS-1",
+    "version": 1,
+    "currencies": [
+      "EUR",
+      "GBP",
+      "USD"
+    ],
+    "grossOnly": true,
+    "unconditionalOnly": true,
+    "requireExactZone": true,
+    "requireKnownFees": true,
+    "rejectConflictingTerms": true
+  }
+}

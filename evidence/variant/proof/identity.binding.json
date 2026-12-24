@@ -1,0 +1,22 @@
+{
+  "ruleId": "BP-IDENTITY-1",
+  "query": "basketproof identity exact sku",
+  "objectId": "sha256-3fafd0eb6b197224c54ea1b50941545fa3bf5d2260b1dba5a9833a6194d3b95d",
+  "range": [
+    0,
+    1060
+  ],
+  "contentSha256": "fd47f606a966196a3236ae8598ca9d3737fd8cb0dc1f984b1736e5d2d171f080",
+  "relativeSource": "cards/identity/SKILL.md",
+  "rule": {
+    "id": "BP-IDENTITY-1",
+    "version": 1,
+    "exactProduct": true,
+    "exactUnit": true,
+    "allowSurplusOnlyByRequest": true,
+    "requireStock": true,
+    "oneOfferPerLine": true,
+    "maxLines": 8,
+    "maxPackUnits": 100000
+  }
+}

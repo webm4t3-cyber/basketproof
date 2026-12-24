@@ -1,0 +1,25 @@
+{
+  "request": {
+    "market": "DE", "zone": "DE-STANDARD", "currency": "EUR",
+    "asOf": "2026-12-24T12:00:00Z",
+    "lines": [
+      {"productId": "000427", "unit": "piece", "quantity": 4, "allowSurplus": false},
+      {"productId": "000843", "unit": "piece", "quantity": 2, "allowSurplus": false}
+    ]
+  },
+  "terms": [
+    {"id":"T-A","seller":"A","market":"DE","zone":"DE-STANDARD","currency":"EUR","observedAt":"2026-12-24T09:00:00Z","source":"synthetic/terms/A","shipping":"6.00","orderFee":"0.00","freeThreshold":"30.00"},
+    {"id":"T-B","seller":"B","market":"DE","zone":"DE-STANDARD","currency":"EUR","observedAt":"2026-12-24T09:00:00Z","source":"synthetic/terms/B","shipping":"5.00","orderFee":"0.00","freeThreshold":"22.00"},
+    {"id":"T-C","seller":"C","market":"DE","zone":"DE-STANDARD","currency":"EUR","observedAt":"2026-12-24T09:00:00Z","source":"synthetic/terms/C","shipping":null,"orderFee":"0.00","freeThreshold":null}
+  ],
+  "offers": [
+    {"id":"A-filter","seller":"A","productId":"000427","unit":"piece","market":"DE","zone":"DE-STANDARD","currency":"EUR","packUnits":2,"price":"4.00","taxIncluded":true,"condition":"unconditional","status":"in_stock","stockPacks":10,"observedAt":"2026-12-24T10:00:00Z","source":"synthetic/offer/A-filter"},
+    {"id":"A-bag","seller":"A","productId":"000843","unit":"piece","market":"DE","zone":"DE-STANDARD","currency":"EUR","packUnits":2,"price":"14.00","taxIncluded":true,"condition":"unconditional","status":"in_stock","stockPacks":10,"observedAt":"2026-12-24T10:00:00Z","source":"synthetic/offer/A-bag"},
+    {"id":"B-filter","seller":"B","productId":"000427","unit":"piece","market":"DE","zone":"DE-STANDARD","currency":"EUR","packUnits":4,"price":"10.00","taxIncluded":true,"condition":"unconditional","status":"in_stock","stockPacks":4,"observedAt":"2026-12-24T10:00:00Z","source":"synthetic/offer/B-filter"},
+    {"id":"B-bag","seller":"B","productId":"000843","unit":"piece","market":"DE","zone":"DE-STANDARD","currency":"EUR","packUnits":2,"price":"12.00","taxIncluded":true,"condition":"unconditional","status":"in_stock","stockPacks":4,"observedAt":"2026-12-24T10:00:00Z","source":"synthetic/offer/B-bag"},
+    {"id":"C-filter","seller":"C","productId":"000427","unit":"piece","market":"DE","zone":"DE-STANDARD","currency":"EUR","packUnits":4,"price":"1.00","taxIncluded":true,"condition":"unconditional","status":"in_stock","stockPacks":5,"observedAt":"2026-12-24T10:00:00Z","source":"synthetic/offer/C-filter"},
+    {"id":"A-old","seller":"A","productId":"000427","unit":"piece","market":"DE","zone":"DE-STANDARD","currency":"EUR","packUnits":4,"price":"1.00","taxIncluded":true,"condition":"unconditional","status":"in_stock","stockPacks":5,"observedAt":"2026-12-23T06:00:00Z","source":"synthetic/offer/A-old"},
+    {"id":"B-member","seller":"B","productId":"000843","unit":"piece","market":"DE","zone":"DE-STANDARD","currency":"EUR","packUnits":2,"price":"3.00","taxIncluded":true,"condition":"members_only","status":"in_stock","stockPacks":5,"observedAt":"2026-12-24T10:00:00Z","source":"synthetic/offer/B-member"},
+    {"id":"lookalike","seller":"B","productId":"427","unit":"piece","market":"DE","zone":"DE-STANDARD","currency":"EUR","packUnits":4,"price":"0.10","taxIncluded":true,"condition":"unconditional","status":"in_stock","stockPacks":5,"observedAt":"2026-12-24T10:00:00Z","source":"synthetic/offer/lookalike"}
+  ]
+}

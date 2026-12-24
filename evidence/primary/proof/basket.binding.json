@@ -1,0 +1,25 @@
+{
+  "ruleId": "BP-BASKET-1",
+  "query": "basketproof basket shipping threshold total",
+  "objectId": "sha256-8fd23d7a9dcfc1500b04fd2cc478521f0e70382caef0714c3873772cd83a6127",
+  "range": [
+    0,
+    1288
+  ],
+  "contentSha256": "1ffff8aa278a3721621aa68c07f5af0beee12d6577819c2b28d65fe6c9dca34c",
+  "relativeSource": "cards/basket/SKILL.md",
+  "rule": {
+    "id": "BP-BASKET-1",
+    "version": 1,
+    "maxCombinations": 100000,
+    "shippingBasis": "seller-merchandise-subtotal",
+    "orderFeeOnce": true,
+    "shippingOnce": true,
+    "tieBreak": [
+      "totalCents",
+      "extraUnits",
+      "sellerCount",
+      "offerIds"
+    ]
+  }
+}

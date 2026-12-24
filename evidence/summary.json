@@ -1,0 +1,48 @@
+{
+  "primaryPin": {
+    "sha256": "854cec82fac102e3beae6fe9470b4533fc982b9b82721acd5308d805f5334278",
+    "stateRoot": "sha256-d8d0c7ac93bd4225ff42ed5324dfda8138f891a2ce1abfa691a4e4f060407626",
+    "scope": "skills",
+    "license": "Apache-2.0"
+  },
+  "variantPin": {
+    "sha256": "6a75cdb6ccc9bcc0f250278f2c6b83f055d50d480584d4a8ad306c6e3080842e",
+    "stateRoot": "sha256-f248ce2b82bc6c2b7ba0fd8f529ca90abae85d8149a5dc2c3d72bb6d0ea28c62",
+    "scope": "skills",
+    "license": "Apache-2.0"
+  },
+  "primaryTotal": "22.00",
+  "primaryOfferIds": [
+    "B-filter",
+    "B-bag"
+  ],
+  "variantTotal": "21.00",
+  "variantOfferIds": [
+    "A-old",
+    "A-bag"
+  ],
+  "changedRule": "maxOfferAgeHours: 24 -> 36 (shipping age unchanged)",
+  "negatives": {
+    "wrongTopic": {
+      "officialVerification": true,
+      "basketproofAccepted": false,
+      "reason": "WRONG_QUERY:BP-RECENCY-1"
+    },
+    "tamperedPack": {
+      "exitCode": 1,
+      "officialRejected": true,
+      "originalSha256": "854cec82fac102e3beae6fe9470b4533fc982b9b82721acd5308d805f5334278",
+      "mutatedSha256": "4ff14d82c922705ca96049a3aab26e1a29d7030179ae5a84f6703da19fe1c9e8"
+    },
+    "oldReceiptAgainstNewPolicy": {
+      "exitCode": 1,
+      "officialRejected": true,
+      "reason": "The older policy receipt cannot be replayed against the new image pin."
+    },
+    "missingRule": {
+      "decision": "ABSTAIN",
+      "reason": "The conditions receipt is absent."
+    }
+  },
+  "scope": "Local synthetic comparison only, not a purchase or market-wide price claim."
+}

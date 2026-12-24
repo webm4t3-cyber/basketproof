@@ -1,0 +1,144 @@
+{
+  "scope": {
+    "market": "DE",
+    "zone": "DE-STANDARD",
+    "currency": "EUR",
+    "asOf": "2026-12-24T12:00:00Z"
+  },
+  "admitted": [
+    {
+      "offerId": "A-filter",
+      "productId": "000427",
+      "seller": "A",
+      "packUnits": 2,
+      "packs": 2,
+      "units": 4,
+      "extra": 0,
+      "lineCents": 800,
+      "source": "synthetic/offer/A-filter",
+      "observedAt": "2026-12-24T10:00:00Z",
+      "termsId": "T-A"
+    },
+    {
+      "offerId": "B-filter",
+      "productId": "000427",
+      "seller": "B",
+      "packUnits": 4,
+      "packs": 1,
+      "units": 4,
+      "extra": 0,
+      "lineCents": 1000,
+      "source": "synthetic/offer/B-filter",
+      "observedAt": "2026-12-24T10:00:00Z",
+      "termsId": "T-B"
+    },
+    {
+      "offerId": "A-old",
+      "productId": "000427",
+      "seller": "A",
+      "packUnits": 4,
+      "packs": 1,
+      "units": 4,
+      "extra": 0,
+      "lineCents": 100,
+      "source": "synthetic/offer/A-old",
+      "observedAt": "2026-12-23T06:00:00Z",
+      "termsId": "T-A"
+    },
+    {
+      "offerId": "A-bag",
+      "productId": "000843",
+      "seller": "A",
+      "packUnits": 2,
+      "packs": 1,
+      "units": 2,
+      "extra": 0,
+      "lineCents": 1400,
+      "source": "synthetic/offer/A-bag",
+      "observedAt": "2026-12-24T10:00:00Z",
+      "termsId": "T-A"
+    },
+    {
+      "offerId": "B-bag",
+      "productId": "000843",
+      "seller": "B",
+      "packUnits": 2,
+      "packs": 1,
+      "units": 2,
+      "extra": 0,
+      "lineCents": 1200,
+      "source": "synthetic/offer/B-bag",
+      "observedAt": "2026-12-24T10:00:00Z",
+      "termsId": "T-B"
+    }
+  ],
+  "rejected": [
+    {
+      "offerId": "C-filter",
+      "productId": "000427",
+      "reasons": [
+        "TERMS_FEES_UNKNOWN_OR_INVALID"
+      ]
+    },
+    {
+      "offerId": "B-member",
+      "productId": "000843",
+      "reasons": [
+        "CONDITIONAL_PRICE"
+      ]
+    }
+  ],
+  "unrelatedOffers": [
+    "lookalike"
+  ],
+  "limitations": "Synthetic or supplied observations only; never a market-wide best-price or live stock claim. No order is placed.",
+  "status": "LOWEST_ADMITTED_TOTAL_FOR_REVIEW",
+  "completeSearch": true,
+  "visited": 6,
+  "result": {
+    "totalCents": 2100,
+    "total": "21.00",
+    "extraUnits": 0,
+    "sellerCount": 1,
+    "lines": [
+      {
+        "offerId": "A-old",
+        "productId": "000427",
+        "seller": "A",
+        "packUnits": 4,
+        "packs": 1,
+        "units": 4,
+        "extra": 0,
+        "lineCents": 100,
+        "source": "synthetic/offer/A-old",
+        "observedAt": "2026-12-23T06:00:00Z",
+        "termsId": "T-A"
+      },
+      {
+        "offerId": "A-bag",
+        "productId": "000843",
+        "seller": "A",
+        "packUnits": 2,
+        "packs": 1,
+        "units": 2,
+        "extra": 0,
+        "lineCents": 1400,
+        "source": "synthetic/offer/A-bag",
+        "observedAt": "2026-12-24T10:00:00Z",
+        "termsId": "T-A"
+      }
+    ],
+    "orders": [
+      {
+        "seller": "A",
+        "subtotalCents": 1500,
+        "shippingCents": 600,
+        "orderFeeCents": 0,
+        "totalCents": 2100,
+        "termsId": "T-A",
+        "termsSource": "synthetic/terms/A",
+        "termsObservedAt": "2026-12-24T09:00:00Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "basketproof-knolo-demo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Original offline shopping quote comparability policy pack and verification demo",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@knolo/cli": "6.2.11",
+    "@knolo/box": "0.1.2",
+    "@knolo/mcp": "0.2.4"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "demo": "node demo.mjs",
+    "verify": "node verify.mjs",
+    "review": "node review.mjs"
+  },
+  "engines": {
+    "node": ">=22.14"
+  },
+  "overrides": {
+    "@knolo/core": "6.2.4",
+    "@knolo/tools": "0.2.2",
+    "@knolo/exchange": "0.1.1"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "ruleId": "BP-RECENCY-1",
+  "query": "basketproof recency timestamp stale offer",
+  "objectId": "sha256-41f10fa462c050a7ece9ee444e3afee3e54b114db7cecbb1417f182d95829310",
+  "range": [
+    0,
+    931
+  ],
+  "contentSha256": "2ffa0e56c26526f34b2eab0806b4285d8f99e745bf847f20fad9aecae87c0aae",
+  "relativeSource": "cards/recency/SKILL.md",
+  "rule": {
+    "id": "BP-RECENCY-1",
+    "version": 1,
+    "maxOfferAgeHours": 24,
+    "maxTermsAgeHours": 24,
+    "futureAllowed": false,
+    "requireSource": true,
+    "requireExplicitUtc": true
+  }
+}

@@ -1,0 +1,6 @@
+node_modules/
+generated-demo/
+regenerated/
+*.log
+.env
+.DS_Store
