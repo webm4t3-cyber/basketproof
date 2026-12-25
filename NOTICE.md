@@ -1,11 +1,11 @@
-# BasketProof — provenance and proposed licensing
+# BasketProof — provenance and licensing
 
 This original demonstration, policy text, executable checker, test cases and
 synthetic fixtures were created by OpenAI's Dot assistant for the human
-entrant to review. It is not a claim of human-only authorship or independent
-human review. The proposed public contribution license is Apache-2.0.
-No public submission, grant of rights or acceptance of contest obligations
-has been made by the assistant. The entrant must approve release.
+entrant @webm4t3-cyber, who has authorized release under Apache-2.0 and
+submission to the Knolo Open-Source Challenge. It is not a claim of human-only
+authorship or independent human review. The entrant is responsible for the
+contribution. The assistant is not the entrant.
 
 Knolo is the upstream open-source project:
 https://github.com/HiveForensics-AI/knolo-core
@@ -13,7 +13,7 @@ There is no claim of affiliation or endorsement.
 
 The program uses official, pinned Apache-2.0-licensed Knolo dependencies from
 npm; those packages are not bundled. Their own notices and licenses apply.
-The standard Apache license text is included for the proposed original release.
+The standard Apache license text is included for the original release.
 The following upstream documentation describes the actual CLI and MCP protocol
 used by the independently implemented local harness:
 

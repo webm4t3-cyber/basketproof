@@ -1,7 +1,7 @@
 # BasketProof — evidence-bound delivered-price comparison
 
 **Knolo Open-Source Challenge, Lane 3** · original offline Knowledge Image and reference checker  
-Status: local submission draft for human entrant review. No external publication has been performed.
+Release prepared for entry by @webm4t3-cyber, the human entrant. OpenAI Dot authored and tested the original pack and checker on the entrant's behalf. No separate human code review is claimed.
 
 ## Why this pack exists
 
@@ -105,4 +105,4 @@ Counterfactual pin:
 
 Only explicit, supplied exact identifiers (not fuzzy or intelligent compatibility), indivisible same-unit packs, known stock and disclosed gross two-decimal prices in the same market/currency/delivery zone. There is one offer per requested product line; the checker does not split a single line across stores. Up to eight distinct lines and at most 100,000 combinations, with a refusal when bounds are exceeded. Tiered shipping, coupons, dynamic shipping quotes, exchange-rate conversion, taxes, authenticity and real availability are outside this demo. All accepted results are **for review only**, never instructions to purchase. Stale or contradictory sources are excluded conservatively. The checker is not a large-scale solver.
 
-The package and checker are original AI-assisted work prepared for the human entrant. All fixture data are fictional. See NOTICE.md for source attribution, and LICENSE for the proposed Apache-2.0 release terms pending the entrant's explicit approval. The entrant, not the AI, must approve the public contribution and stand behind it. No proprietary upstream code, user projects, transcripts, or customer data are distributed.
+The package and checker are original AI-assisted work prepared for the human entrant. All fixture data are fictional. See NOTICE.md for provenance and LICENSE for the Apache-2.0 release terms approved by the human entrant. The entrant, not the AI, is responsible for this contribution. No proprietary upstream code, user projects, transcripts, or customer data are distributed.
