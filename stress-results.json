@@ -1,0 +1,12 @@
+{
+  "seed": "0x5c31f230",
+  "comparedCases": 1065,
+  "completeCases": 1003,
+  "abstentions": 53,
+  "rejectedInputs": 9,
+  "combinationsVisited": 5569490,
+  "original_ms": 3705.24308,
+  "optimized_ms": 465.17145699999924,
+  "speedup": 7.965327674866359,
+  "node": "v24.24.0"
+}
