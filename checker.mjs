@@ -171,11 +171,30 @@ export function compare(request,offers,terms,rules){
     if(combinations>p.basket.maxCombinations)return {...base,status:'ABSTAIN_SEARCH_LIMIT',completeSearch:false,combinationsLowerBound:combinations};
   }
   let best=null,visited=0;
-  const walk=(selected,idx)=>{
-    if(idx===choices.length){visited++;const c=cost(selected);if(better(c,best))best=c;return;}
-    for(const candidate of choices[idx])walk([...selected,candidate],idx+1);
+  // A teljes keresés megmarad, de nem építjük újjá minden levélnél
+  // az összes rendelést. A szállítási küszöb elérése akár negatív
+  // költségkülönbséget is eredményezhet, ezért nincs hibás mohó metszés.
+  const selected=new Array(choices.length),subtotals=new Map();
+  const orderTotal=(subtotal,t)=>subtotal+t.orderFee+(t.threshold!==null&&subtotal>=t.threshold?0:t.shipping);
+  const walk=(idx,total,extra)=>{
+    if(idx===choices.length){
+      visited++;
+      if(best&&(total>best.totalCents||(total===best.totalCents&&(
+        extra>best.extraUnits||(extra===best.extraUnits&&subtotals.size>best.sellerCount)))))return;
+      const c=cost(selected.slice());
+      if(better(c,best))best=c;
+      return;
+    }
+    for(const candidate of choices[idx]){
+      const {seller,lineCents,terms}=candidate,old=subtotals.get(seller);
+      const next=(old??0)+lineCents;
+      const delta=orderTotal(next,terms)-(old===undefined?0:orderTotal(old,terms));
+      subtotals.set(seller,next);selected[idx]=candidate;
+      walk(idx+1,total+delta,extra+candidate.extra);
+      if(old===undefined)subtotals.delete(seller);else subtotals.set(seller,old);
+    }
   };
-  walk([],0);
+  walk(0,0,0);
   const {lines,orders,totalCents,extraUnits,sellerCount}=best;
   return {...base,status:'LOWEST_ADMITTED_TOTAL_FOR_REVIEW',completeSearch:true,visited,
     result:{totalCents,total:money(totalCents),extraUnits,sellerCount,
